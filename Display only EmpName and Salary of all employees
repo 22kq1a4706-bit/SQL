@@ -1,0 +1,9 @@
+SELECT EmpName,Salary FROM employee;
+--+---------+----------+
+| EmpName | Salary   |
++---------+----------+
+| John    | 50000.00 |
+| Alice   | 60000.00 |
+| Bob     | 55000.00 |
+| Carol   | 45000.00 |
++---------+----------+

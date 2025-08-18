@@ -1,0 +1,10 @@
+SELECT e.EmpID, e.EmpName, e.Salary, e.HireDate
+FROM employee e
+JOIN Dept d ON e.DeptID = d.DeptID
+WHERE d.DeptName = 'IT';
+
+--+-------+---------+----------+------------+
+| EmpID | EmpName | Salary   | HireDate   | 
++-------+---------+----------+------------+
+|   102 | Alice   | 60000.00 | 2019-07-10 |
++-------+---------+----------+------------+

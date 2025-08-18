@@ -1,0 +1,10 @@
+SELECT DeptID, COUNT(*) AS employee-count
+    FROM employee
+    GROUP BY DeptID
+    HAVING COUNT(*) > 1;
+
++--------+---------+------+
+| DeptID | employee-count |
++--------+---------+------+
+|      1 |       2        |
++--------+---------+------+

@@ -1,0 +1,10 @@
+SELECT DeptID, MAX(Salary) AS MaxSalary
+FROM employee
+GROUP BY DeptID;
+--+--------+-----------+
+| DeptID | MaxSalary |
++--------+-----------+
+|      1 |  55000.00 |
+|      2 |  60000.00 |
+|      3 |  45000.00 |
++--------+-----------+

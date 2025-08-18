@@ -1,0 +1,7 @@
+SELECT COUNT(*) AS TotalEmployees FROM employee;
+
+-- +----------------+
+| TotalEmployees |
++----------------+
+|              4 |
++----------------+

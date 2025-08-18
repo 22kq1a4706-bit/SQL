@@ -1,0 +1,6 @@
+SELECT AVG(Salary) AS AverageSalary FROM employee;
+--+---------------+
+| AverageSalary |
++---------------+
+|  52500.000000 |
++---------------+

@@ -1,0 +1,14 @@
+CREATE TABLE dept(DeptID INT PRIMARY KEY, DeptName VARCHAR(100) NOT NULL
+);
+
+INSERT INTO dept VALUES(1, 'HR'),
+(2, 'IT'),
+(3, 'Sales');
+
+--+--------+----------+
+| DeptID | DeptName |
++--------+----------+
+|      1 | HR       |
+|      2 | IT       |
+|      3 | Sales    |
++--------+----------+
